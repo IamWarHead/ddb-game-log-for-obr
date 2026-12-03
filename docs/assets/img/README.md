@@ -60,6 +60,16 @@ Until a file exists, the page shows a labelled placeholder box with the file nam
 | `statistics-import.png` | Statistics, Settings tab, "Import and export" section | features/statistics |
 | `statistics-recap-card.png` | A session recap card in the roll list | features/statistics |
 | `statistics-recap-discord.png` | The session recap embed in a Discord channel | features/statistics |
+| `party-panel-detailed.png` | The party panel, Detailed view, with 3–5 characters: HP bars, AC, a condition, exhaustion; one character Bloodied or Low HP | features/party-panel |
+| `party-panel-settings.png` | Settings, Characters page, Party panel section (top part: switch, members, order, low HP) | features/party-panel |
+| `party-panel-button.png` | The Gamelog window with the Party button | features/party-panel |
+| `party-panel-players-settings.png` | Settings, Characters page, Party panel section, Players part: **Players see the other characters** on, **Other characters' HP** and **Players also see** with a few items ticked | features/party-panel |
+| `party-panel-compact.png` | The party panel, Compact view, with the summary chips in the header | features/party-panel |
+| `party-panel-combat.png` | The party panel during combat, Order set to Initiative order, the active character with the blue ring and turn marker; the Initiative Tracker open next to it | features/party-panel |
+| `party-strip.png` | The on-screen strip on the top edge of the map, outside combat; one character Down with death saves if possible | features/party-panel |
+| `party-strip-combat.png` | The on-screen strip during combat: initiative order, counts on the portraits, the active character highlighted; the Initiative Tracker visible | features/party-panel |
+| `party-panel-player.png` | The party panel as a player (or the GM's Player view), other characters' HP shown as a state, own character marked You | features/party-panel |
+| `party-panel-browser-settings.png` | Settings, Characters page, Party panel section, the In this browser part (corner, offsets, click outside, strip position) | features/party-panel |
 | `legendary-patrons.png` | Settings, Legendary Patrons page with a few names on the list | features/legendary-patrons |
 | `integrations.png` | Settings, Integrations page with the four integration switches | integrations |
 | `avrae-roll.png` | A roll made with Avrae shown as a card | integrations |

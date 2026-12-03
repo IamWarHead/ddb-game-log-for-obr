@@ -17,6 +17,7 @@ The first time you are in a room where a GM relays D&D Beyond rolls, a small wel
 - **Roll cards** appear in a corner of your map when someone rolls. They fade out by themselves, or you can dismiss them with **✕**, or **Clear all**.
 - Cards can have a theme and a character avatar, if the GM's membership includes them, see [Card look]({{ '/features/card-look.html' | relative_url }}).
 - Initiative rolls can show the roller's Dexterity, if the GM switched that on.
+- The **Party** button in the Gamelog window opens the party panel, and a strip of the party's portraits and HP can show over the map, if the GM shares them. What you see of the other characters is up to the GM; your own character is always shown in full. See [Party panel]({{ '/features/party-panel.html#what-players-see' | relative_url }}).
 
 {% include screenshot.html src="player-roll-list.png" alt="The Gamelog window as a player: the roll list without a Settings button" %}
 
