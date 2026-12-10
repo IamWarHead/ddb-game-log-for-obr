@@ -362,7 +362,7 @@ await OBR.broadcast.sendMessage(
 
 ## Asking the party for a group roll
 
-When a monster's attack or ability forces a saving throw, your extension can ask the party for it. Gamelog opens a [group roll]({{ '/features/party-panel.html#group-rolls' | relative_url }}) in the GM's party panel, the same request the GM would start with **Ask**, and opens the panel. The characters' D&D Beyond rolls then fill in the card by themselves. With **Pop up requests for players** on, their players get the roll request window too.
+When a monster's attack or ability forces a saving throw, your extension can ask the party for it. Gamelog opens a [group roll]({{ '/features/party-panel.html#group-rolls' | relative_url }}) in the GM's party panel, the same request the GM would start with **Ask**, and opens the panel. The characters' D&D Beyond rolls then fill in the card by themselves. Rolls sent through the [roll API](#sending-a-roll) show in the log but do not fill it in: the GM enters those totals on the card. With **Pop up requests for players** on, their players get the roll request window too.
 
 Send the request to `com.ddbgamelog/api/request` with `destination: "LOCAL"`, from the **GM's** browser:
 
