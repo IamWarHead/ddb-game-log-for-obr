@@ -174,6 +174,8 @@ Click **Ask**. Only one request is open at a time: asking for a new one closes t
 
 {% include screenshot.html src="party-request-form.png" alt="The Ask for a group roll form in the party panel" %}
 
+Other Owlbear extensions that support it, for example a monster's save DC in 5e Tools, can ask too: the panel opens with the request for the characters the monster targets, or for the whole party. Switch on **Settings → Integrations → Other Owlbear extensions** for that, see [Other Owlbear extensions]({{ '/integrations.html#other-owlbear-extensions' | relative_url }}).
+
 ### The card
 
 The card sits above the list of characters. Each character shows one of **Not rolled yet**, **Rolled** (no DC), **Passed** or **Failed**, with the total and the d20. The summary reads for example "3 passed · 1 failed · 1 pending", and a group check adds **Group succeeds** or **Group fails**. A request that closes by itself shows **Closes in** with the time left, see [Settings](#settings).
