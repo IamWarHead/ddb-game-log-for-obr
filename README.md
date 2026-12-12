@@ -22,6 +22,7 @@ Step by step: [Install](https://iamwarhead.github.io/ddb-game-log-for-obr/instal
 - **Card look:** themes and character avatars (Basic).
 - **Character linking:** link tokens to D&D Beyond characters by hand (free), or import the party (PRO).
 - **Initiative:** an initiative roll sets the token's place in Owlbear Rodeo's Initiative Tracker, with an optional Dexterity tiebreaker. Free.
+- **Party panel (PRO):** hit points, conditions and more of the whole party at a glance, an on-screen strip, and group checks and saves for the GM.
 - **Live token stats (PRO):** hit points and armor class follow D&D Beyond through Stat Bubbles for D&D.
 - **Monster rolls and the D&D Beyond player app (PRO).**
 - **Avrae rolls (PRO).**
