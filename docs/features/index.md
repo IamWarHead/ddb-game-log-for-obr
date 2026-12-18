@@ -16,6 +16,7 @@ Each page states the membership tier it needs. The full list is on the [Tiers]({
 | [Character linking]({{ '/features/character-linking.html' | relative_url }}) | Free, party import in PRO |
 | [Initiative]({{ '/features/initiative.html' | relative_url }}) | Free |
 | [Live token stats]({{ '/features/live-token-stats.html' | relative_url }}) | PRO |
+| [Party panel]({{ '/features/party-panel.html' | relative_url }}) | PRO |
 | [Discord]({{ '/features/discord.html' | relative_url }}) | PRO |
 | [Statistics]({{ '/features/statistics.html' | relative_url }}) | Free teaser, Basic, PRO |
 | [Legendary Patrons]({{ '/features/legendary-patrons.html' | relative_url }}) | MAX |

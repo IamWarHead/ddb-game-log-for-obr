@@ -38,6 +38,7 @@ The membership is the one of the GM whose browser relays D&D Beyond rolls, and i
 | Rolls made with the Avrae Discord bot | PRO |
 | Party import, Dexterity from D&D Beyond | PRO |
 | Live token stats through Stat Bubbles for D&D | PRO |
+| Party panel and on-screen strip, following the Initiative Tracker | PRO |
 | Discord relay of public rolls | PRO |
 | Statistics: monsters, checks, combat, luck, charts, awards, history, export, import | PRO |
 | Session recap to the roll list and to Discord | PRO |

@@ -74,4 +74,6 @@ Switch it on under **Settings → Integrations → Other Owlbear extensions**.
 - Discord, the statistics and the initiative tracker ignore these rolls.
 - It needs PRO on the account of the GM who relays the room. Players do not need PRO.
 
-Are you an extension developer and want to send rolls to Gamelog? See the [Extension API]({{ '/extension-api.html' | relative_url }}) for the schema and examples.
+Extensions can also ask the party for a group roll, for example a saving throw against a monster's ability. The GM's [party panel]({{ '/features/party-panel.html#group-rolls' | relative_url }}) then opens with the request, as if the GM had asked in it. This needs the party panel on, and only works from a GM's browser.
+
+Are you an extension developer and want to send rolls or group roll requests to Gamelog? See the [Extension API]({{ '/extension-api.html' | relative_url }}) for the schema and examples.

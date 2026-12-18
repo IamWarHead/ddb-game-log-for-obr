@@ -64,6 +64,12 @@ Check these in order:
 
 If you changed your Patreon membership, the change arrives within seconds. If your tier still looks wrong a minute later, reload the room.
 
+## A player rolls through Beyond20 {#beyond20}
+
+The Beyond20 browser extension rewrites D&D Beyond's rolls: damage arrives as a custom roll, so its card shows the wrong roll type. When a roll comes in like that, the relaying GM gets a warning naming the character, once per character and session, and the character is listed in the diagnostics report.
+
+Ask the player to disable Beyond20 on D&D Beyond while you play with Gamelog. Gamelog already brings their D&D Beyond rolls into the room.
+
 ## The Patreon login window does not open {#patreon-window}
 
 Pressing **Log in with Patreon** opens a small window. A popup blocker stops it: Safari blocks pop-ups by default; Brave, uBlock Origin, AdGuard and similar extensions do the same.

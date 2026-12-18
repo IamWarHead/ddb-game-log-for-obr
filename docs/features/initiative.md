@@ -58,3 +58,7 @@ With **Ask me first**, a window opens in the browser of the GM who relays rolls:
 {% include screenshot.html src="replace-initiative-setting.png" alt="Settings, Characters page, the When the token already has initiative setting" %}
 
 {% include screenshot.html src="replace-initiative-dialog.png" alt="The Replace initiative? window" %}
+
+## Party panel and on-screen strip
+
+The [party panel]({{ '/features/party-panel.html#combat' | relative_url }}) (PRO) follows the Initiative Tracker too: the character whose turn it is is highlighted, the panel can sort by initiative, and the on-screen strip can order the party by initiative, show each count and put the active character first.

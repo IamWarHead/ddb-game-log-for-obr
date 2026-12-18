@@ -59,6 +59,17 @@ Owlbear Rodeo has no private channel between players, so a private roll cannot b
 
 Monster rolls and the Discord relay follow the same rule: only public rolls are shared.
 
+### Change who sees a roll, or remove it {#roll-controls}
+
+The GM whose browser relays D&D Beyond has two buttons on each card in the Gamelog window, except pending rolls and recaps:
+
+| Button | What it does |
+| --- | --- |
+| Eye | Makes a private roll public: it reaches every player as a new card. Click it again to make the roll private: it leaves the players' roll lists and the map |
+| Bin | Removes the roll for the whole room: from every roll list and the map. The roll does not come back if D&D Beyond sends it again |
+
+Pending rolls have no buttons; wait until the roll is done. Players who join or reload later get exactly the relaying GM's list.
+
 ## Settings
 
 **Settings → Rolls & cards.** These settings apply to the whole room.

@@ -1,7 +1,7 @@
 ---
 title: Legendary Patrons
 parent: Features
-nav_order: 8
+nav_order: 9
 ---
 
 # Legendary Patrons
