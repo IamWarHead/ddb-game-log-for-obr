@@ -6,7 +6,7 @@ nav_order: 4
 
 # Initiative
 
-**Tier:** Free. Reading the Dexterity from D&D Beyond is PRO.
+**Tier:** Free. Turn notifications are Basic. Reading the Dexterity from D&D Beyond is PRO.
 
 When a character rolls initiative on D&D Beyond, Gamelog can set the linked token's initiative in Owlbear Rodeo's **Initiative Tracker** extension. It is **off by default**: switch on **Set initiative from rolls** under **Settings → Characters → Initiative**.
 
@@ -58,6 +58,25 @@ With **Ask me first**, a window opens in the browser of the GM who relays rolls:
 {% include screenshot.html src="replace-initiative-setting.png" alt="Settings, Characters page, the When the token already has initiative setting" %}
 
 {% include screenshot.html src="replace-initiative-dialog.png" alt="The Replace initiative? window" %}
+
+## Turn notifications {#turn-notifications}
+
+**Tier:** Basic.
+
+Owlbear Rodeo's Initiative Tracker has no alert for whose turn it is. With Gamelog Basic or higher, every browser tells its own player:
+
+- **Your turn**: a notification when one of your characters' tokens becomes active.
+- **You're up next**: a heads-up when the next token in the order is yours.
+- **Sound**: a short chime with the notification.
+
+Your characters are the ones you [claimed]({{ '/features/character-linking.html#claims' | relative_url }}), else the ones whose token you placed; for a token that is not linked, whoever placed it. Hidden tokens never notify. All three are on by default.
+
+Players open the page with the **bell** in the header of the Gamelog window, which is their first Settings button; the GM finds it under **Settings → Notifications**. The choices are saved per browser, not per room. **Test** shows a sample notification with its sound. The GM has **Every turn** instead (off by default): the name of every visible token whose turn begins.
+
+{: .note }
+Browsers only play the chime in an extension window you clicked since it opened: the Gamelog window, the party panel, the on-screen strip or the settings. Click one of them once and it works; without, the notification shows silently. Reloading the page or changing the scene does not announce a turn: a notification follows a change of the active token.
+
+The membership is the one of the GM who relays: without Basic, nobody gets the notifications.
 
 ## Party panel and on-screen strip
 

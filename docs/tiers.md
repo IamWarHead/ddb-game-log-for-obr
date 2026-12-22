@@ -28,11 +28,13 @@ The membership is the one of the GM whose browser relays D&D Beyond rolls, and i
 | Roll card position, fade out, roll history settings | Free |
 | Manual character linking, Dexterity typed per token | Free |
 | Initiative from rolls, Dexterity tiebreaker | Free |
+| Character claims: players pick their character | Free |
 | Rolls from other Owlbear extensions | Free |
 | Statistics: session so far (teaser) | Free |
 | Card themes | Basic |
 | D&D Beyond character avatars on cards | Basic |
 | Statistics: party at a glance, highlights, character table, range filter | Basic |
+| "Your turn" notification from the Initiative Tracker | Basic |
 | Monster rolls | PRO |
 | Rolls from the D&D Beyond mobile app | PRO |
 | Rolls made with the Avrae Discord bot | PRO |
