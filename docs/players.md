@@ -29,7 +29,7 @@ Gamelog knows which character is yours when you placed its token. If your GM pla
 
 ## Turn notifications {#turn-notifications}
 
-With the GM's membership on Gamelog Basic or higher, you get a notification when your character's turn starts and when you are up next, with a chime. Turn them off with the **bell** in the Gamelog window. Click the party panel or another Gamelog window once so the browser lets the chime play. See [Turn notifications]({{ '/features/initiative.html#turn-notifications' | relative_url }}).
+With the GM's membership on Gamelog Basic or higher, you get a notification when your character's turn starts and when you are up next, with a chime. Turn them off with the **bell** in the Gamelog window. The notification needs no party panel. The chime plays only while a Gamelog window (the roll list, the settings, and with PRO the party panel or the on-screen strip) is open and you clicked in it, because browsers block sound otherwise; without it the notification shows silently. See [Turn notifications]({{ '/features/initiative.html#turn-notifications' | relative_url }}).
 
 ## What you do not get
 

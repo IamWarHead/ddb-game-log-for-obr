@@ -74,7 +74,7 @@ Your characters are the ones you [claimed]({{ '/features/character-linking.html#
 Players open the page with the **bell** in the header of the Gamelog window, which is their first Settings button; the GM finds it under **Settings → Notifications**. The choices are saved per browser, not per room. **Test** shows a sample notification with its sound. The GM has **Every turn** instead (off by default): the name of every visible token whose turn begins.
 
 {: .note }
-Browsers only play the chime in an extension window you clicked since it opened: the Gamelog window, the party panel, the on-screen strip or the settings. Click one of them once and it works; without, the notification shows silently. Reloading the page or changing the scene does not announce a turn: a notification follows a change of the active token.
+The notification itself needs only Basic: no party panel (PRO) or strip. Browsers only play the chime in an extension window you clicked since it opened: the Gamelog window or the settings, and with PRO the party panel or the on-screen strip. Without such a window the notification shows silently. Reloading the page or changing the scene does not announce a turn: a notification follows a change of the active token.
 
 The membership is the one of the GM who relays: without Basic, nobody gets the notifications.
 
