@@ -137,7 +137,7 @@ The GM can always hide the strip. Players can while **Players may hide it** is o
 
 ## What players see {#what-players-see}
 
-Players get the **Party** button in the Gamelog window, if the GM lets them. Their own character, a linked token they placed, is always shown in full, marked **You** and with a green border.
+Players get the **Party** button in the Gamelog window, if the GM lets them. Their own character, the one they [claimed]({{ '/features/character-linking.html#claims' | relative_url }}) or else a linked token they placed, is always shown in full, marked **You** and with a green border.
 
 {% include screenshot.html src="party-panel-players-settings.png" alt="Settings, Characters page, Party panel section, the Players settings" %}
 
@@ -203,7 +203,7 @@ The buttons at the bottom of the card:
 Players never see the DC, the card or anyone's total. Two settings let them know what is asked:
 
 - **Players see open requests**: the party panel of a player says what is asked of their own characters, with **rolled** or **to roll** for each.
-- **Pop up requests for players**: a window opens when a request asks for one of their characters, or for one no player owns, so every player is asked then. It names the roll and tells them to roll it on D&D Beyond; the result comes in by itself. Click **OK** to close it. It closes by itself once they have all rolled or the request closed. A player owns a character when they placed one of its tokens. Other characters are named only when players see them in the panel, otherwise they are only counted. Players who may not open the panel get no pop-up.
+- **Pop up requests for players**: a window opens when a request asks for one of their characters, or for one no player owns, so every player is asked then. It names the roll and tells them to roll it on D&D Beyond; the result comes in by itself. Click **OK** to close it. It closes by itself once they have all rolled or the request closed. A player owns a character when they claimed it or, without a claim, placed one of its tokens. Other characters are named only when players see them in the panel, otherwise they are only counted. Players who may not open the panel get no pop-up.
 
 {% include screenshot.html src="party-request-popup.png" alt="The roll request window a player gets" %}
 

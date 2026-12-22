@@ -23,9 +23,17 @@ The first time you are in a room where a GM relays D&D Beyond rolls, a small wel
 
 You see **public** rolls only. Rolls that someone sent to the DM or kept to themselves on D&D Beyond are not shown to you in Owlbear Rodeo, see [Who sees a roll]({{ '/features/rolls-and-roll-cards.html#who-sees-a-roll-free' | relative_url }}).
 
+## Claim your character {#claim}
+
+Gamelog knows which character is yours when you placed its token. If your GM placed it, click **Claim character** in the Gamelog window or the party panel, pick your character and click **Claim**. Your choice is remembered in this room. If another player already has that character, or you switch, the GM has to approve it first. See [Character claims]({{ '/features/character-linking.html#claims' | relative_url }}).
+
+## Turn notifications {#turn-notifications}
+
+With the GM's membership on Gamelog Basic or higher, you get a notification when your character's turn starts and when you are up next, with a chime. Turn them off with the **bell** in the Gamelog window. The notification needs no party panel. The chime plays only while a Gamelog window (the roll list, the settings, and with PRO the party panel or the on-screen strip) is open and you clicked in it, because browsers block sound otherwise; without it the notification shows silently. See [Turn notifications]({{ '/features/initiative.html#turn-notifications' | relative_url }}).
+
 ## What you do not get
 
-- **No settings.** Only the GM has the Settings button. The GM's choices apply to the whole room.
+- **No room settings.** Only the GM has the Settings button for the room; your only page is the notifications one, behind the bell. The GM's choices apply to the whole room.
 - **No statistics.** The statistics page is for the GM.
 - **Rolls while no GM is connected.** Rolls reach the room through the GM's browser. If no GM has D&D Beyond connected in the room, no new rolls arrive; ask your GM to check, see [Troubleshooting]({{ '/troubleshooting.html' | relative_url }}#rolls-do-not-arrive).
 
